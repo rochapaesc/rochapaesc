@@ -1,54 +1,125 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&text=Gabriel Rocha&color=0:00BCFF,100:00FF89&height=230&section=header&fontColor=ffffff" />
+<h1 align="center">Gabriel Rocha</h1>
 
-<div>
-    <p align="center">
-        Atualmente, sou Tech Lead em uma empresa de TI, onde sou responsável por gerenciar o ciclo 
-        completo de desenvolvimento de software, desde o planejamento até o deploy. Além de liderar a equipe de 
-        desenvolvimento, cuido da infraestrutura, hospedagem, versionamento de código, qualidade do 
-        código e automação de processos. Minha principal atuação é em back-end, mas também coordeno o trabalho dos 
-        desenvolvedores front-end e garanto a integração contínua e a entrega eficiente do produto.
-    </p>
-</div>
+<p align="center">
+  Software Engineer · Back-end · Django · Mobile · Flutter · Docker
+  <br><br>
+  <a href="https://www.linkedin.com/in/rochapaesc/">LinkedIn</a> ·
+  <a href="https://wa.me/5589999228477">WhatsApp</a> ·
+  <a href="https://www.instagram.com/rochapaesc/">Instagram</a> ·
+  <a href="https://t.me/rochapaesc">Telegram</a>
+</p>
 
-<br />
+<br>
 
-<div align="center" style="display: inline_block">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python" />
-    <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="dart" />
-    <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="javascript" />
-    <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=green" alt="django" />
-    <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="flutter" />
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="reactjs" />
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="html5" />
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="css3" />
-    <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="postgresql" />
-    <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="git" />
-</div>
+Hi! I'm Gabriel, a software engineer from Brazil. For over 2 years I've been taking systems from
+the first planning meeting to production.
 
-<br />
+Today I work at an IT company, where I:
 
-<!-- <div align="center">
-    <img width="50%" src="https://github-readme-stats.vercel.app/api?username=rochapaesc&show_icons=true&count_private=true&hide_border=true" />
-    <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rochapaesc&layout=compact&hide_border=true&hide=jupyter%20notebook" />
-    <img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=rochapaesc&bg_color=ffffff&color=0000ff&hide_border=true&line=808080&point=0000ff&area=true" atl="https://github.com/ashutosh00710/github-readme-activity-graph" />
-</div>
+- take our systems through the whole cycle, from planning to deploy;
+- run our infrastructure and hosting;
+- look after version control, code quality and continuous integration;
+- write most of the back end myself and coordinate the front-end developers.
 
-<br /> -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/rochapaesc/rochapaesc/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
+<details>
+<summary><b>Em português</b></summary>
+<br>
 
-<br />
+Oi! Sou o Gabriel, engenheiro de software. Há mais de 2 anos levo sistemas da primeira reunião de
+planejamento até a produção.
 
-<!-- <p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=rochapaesc&theme=darkhub&row=1&no-bg=true&margin-w=15&margin-h=15" />
-</p> -->
+Hoje trabalho em uma empresa de TI, onde:
 
-<div align="center">
-    <a href="https://www.instagram.com/rochapaesc/"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-    <a href="https://www.linkedin.com/in/rochapaesc/"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-    <a href="https://t.me/rochapaesc"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"></a>
-    <a href="https://wa.me/+5589999228477"><img src="https://img.shields.io/badge/whatsapp-4B7F1.svg?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
-</div>
+- levo os sistemas pelo ciclo inteiro, do planejamento ao deploy;
+- cuido da infraestrutura e da hospedagem;
+- respondo pelo versionamento, pela qualidade do código e pela integração contínua;
+- escrevo a maior parte do back-end e coordeno quem faz o front-end.
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF89,100:00BCFF&height=120&section=footer" />
+Os três sistemas abaixo estão no ar: o Weducar, de gestão escolar; o WScan, que corrige provas pela
+foto do cartão-resposta; e o Licittudo, de orçamentos de obras e licitações.
+
+Para conversar, me chame no [LinkedIn](https://www.linkedin.com/in/rochapaesc/) ou no
+[WhatsApp](https://wa.me/5589999228477).
+
+</details>
+
+## Shipped and live
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://lp.weducar.com/"><img src="assets/weducar.jpg" alt="Weducar landing page"></a>
+      <h3><a href="https://lp.weducar.com/">Weducar</a></h3>
+      School management: grades, report cards, attendance and WhatsApp messages to families.
+      <br><br>
+      <sub>Django · PostgreSQL · Redis · React · Astro · 2025</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://wscan.com.br/"><img src="assets/wscan.jpg" alt="WScan landing page"></a>
+      <h3><a href="https://wscan.com.br/">WScan</a></h3>
+      Grades multiple-choice tests from a phone photo of the answer sheet.
+      <br><br>
+      <sub>Django · PostgreSQL · Redis · React · Flutter · 2026</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://licittudo.com.br/"><img src="assets/licittudo.jpg" alt="Licittudo landing page"></a>
+      <h3><a href="https://licittudo.com.br/">Licittudo</a></h3>
+      Construction and public-tender budgets, built on the SINAPI, SICRO, ORSE and SEINFRA price tables.
+      <br><br>
+      <sub>Django · PostgreSQL · Redis · React · Astro · 2026</sub>
+    </td>
+  </tr>
+</table>
+
+## Stack
+
+<table>
+  <tr>
+    <td><b>Back end</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cdjango%2Cpostgres%2Credis&theme=dark">
+        <img alt="Python, Django, PostgreSQL and Redis" src="https://skillicons.dev/icons?i=python%2Cdjango%2Cpostgres%2Credis&theme=light" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Mobile</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart&theme=dark">
+        <img alt="Flutter and Dart" src="https://skillicons.dev/icons?i=flutter%2Cdart&theme=light" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Front end</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Castro&theme=dark">
+        <img alt="React and Astro" src="https://skillicons.dev/icons?i=react%2Castro&theme=light" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Infra</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgit&theme=dark">
+        <img alt="Docker and Git" src="https://skillicons.dev/icons?i=docker%2Cgit&theme=light" height="40">
+      </picture>
+    </td>
+  </tr>
+</table>
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rochapaesc/rochapaesc/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/rochapaesc/rochapaesc/output/github-contribution-grid-snake.svg">
+</picture>
+
+<br>
+
+Want to talk? Message me on [LinkedIn](https://www.linkedin.com/in/rochapaesc/) or
+[WhatsApp](https://wa.me/5589999228477).
