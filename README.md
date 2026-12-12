@@ -11,39 +11,36 @@
 
 <br>
 
-Hi! I'm Gabriel, a software engineer from Brazil. For over 2 years I've been taking systems from
-the first planning meeting to production.
+Hi! I'm Gabriel, a software engineer from Brazil with a degree in Systems Analysis and
+Development. I've been programming since high school, and for more than two years it has been my
+job.
 
-Today I work at an IT company, where I:
+At the IT company where I work, I built the three systems below and take care of them end to end:
+planning, development, servers and deploys, plus code quality and CI/CD on GitHub Actions.
 
-- take our systems through the whole cycle, from planning to deploy;
-- run our infrastructure and hosting;
-- look after version control, code quality and continuous integration;
-- write most of the back end myself and coordinate the front-end developers.
+Outside work, I study machine learning and deep learning and build projects in the field. In 2026
+I published a paper at CLEI, in Mexico.
 
 <details>
 <summary><b>Em português</b></summary>
 <br>
 
-Oi! Sou o Gabriel, engenheiro de software. Há mais de 2 anos levo sistemas da primeira reunião de
-planejamento até a produção.
+Oi! Sou o Gabriel, engenheiro de software formado em Análise e Desenvolvimento de Sistemas.
+Programo desde o ensino médio, e há mais de dois anos isso é o meu trabalho.
 
-Hoje trabalho em uma empresa de TI, onde:
+Na empresa de TI onde trabalho, criei os três sistemas abaixo e cuido deles de ponta a ponta:
+planejamento, desenvolvimento, servidores e deploy, além da qualidade do código e do CI/CD no
+GitHub Actions.
 
-- levo os sistemas pelo ciclo inteiro, do planejamento ao deploy;
-- cuido da infraestrutura e da hospedagem;
-- respondo pelo versionamento, pela qualidade do código e pela integração contínua;
-- escrevo a maior parte do back-end e coordeno quem faz o front-end.
-
-Os três sistemas abaixo estão no ar: o Weducar, de gestão escolar; o WScan, que corrige provas pela
-foto do cartão-resposta; e o Licittudo, de orçamentos de obras e licitações.
+Fora do trabalho, estudo machine learning e deep learning e desenvolvo projetos na área. Em 2026,
+publiquei um artigo no CLEI, no México.
 
 Para conversar, me chame no [LinkedIn](https://www.linkedin.com/in/rochapaesc/) ou no
 [WhatsApp](https://wa.me/5589999228477).
 
 </details>
 
-## Shipped and live
+## What I've built
 
 <table>
   <tr>
@@ -71,43 +68,74 @@ Para conversar, me chame no [LinkedIn](https://www.linkedin.com/in/rochapaesc/) 
   </tr>
 </table>
 
+## Research
+
+**[A Shap-Guided Diagnostic Framework for Post-Drift Analysis in Network Intrusion Detection Systems](https://ieeexplore.ieee.org/abstract/document/11808720)**
+<br>
+<sub>Gabriel R. P. Costa, Ana V. D. Carvalho · CLEI 2026, Mexico City · IEEE</sub>
+
+When new attacks appear, intrusion detection models lose accuracy without saying why. The framework
+uses SHAP to point out which traffic features caused the drop and to isolate the suspicious
+traffic, with no retraining and no labels from production.
+
+I also co-authored [another paper](https://ieeexplore.ieee.org/document/11808887) at the same
+conference.
+
 ## Stack
 
 <table>
   <tr>
-    <td><b>Back end</b></td>
-    <td>
+    <td align="center" valign="top" colspan="2" width="320">
+      <b>Back end</b>
+      <br><br>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cdjango%2Cpostgres%2Credis&theme=dark">
         <img alt="Python, Django, PostgreSQL and Redis" src="https://skillicons.dev/icons?i=python%2Cdjango%2Cpostgres%2Credis&theme=light" height="40">
       </picture>
+      <br>
+      <sub>Python · Django<br>PostgreSQL · Redis</sub>
     </td>
-  </tr>
-  <tr>
-    <td><b>Mobile</b></td>
-    <td>
+    <td align="center" valign="top" colspan="2" width="320">
+      <b>Mobile</b>
+      <br><br>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart&theme=dark">
         <img alt="Flutter and Dart" src="https://skillicons.dev/icons?i=flutter%2Cdart&theme=light" height="40">
       </picture>
+      <br>
+      <sub>Flutter · Dart</sub>
     </td>
-  </tr>
-  <tr>
-    <td><b>Front end</b></td>
-    <td>
+    <td align="center" valign="top" colspan="2" width="320">
+      <b>Front end</b>
+      <br><br>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Castro&theme=dark">
         <img alt="React and Astro" src="https://skillicons.dev/icons?i=react%2Castro&theme=light" height="40">
       </picture>
+      <br>
+      <sub>React · Astro</sub>
     </td>
   </tr>
   <tr>
-    <td><b>Infra</b></td>
-    <td>
+    <td align="center" valign="top" colspan="3" width="480">
+      <b>ML &amp; data</b>
+      <br><br>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgit&theme=dark">
-        <img alt="Docker and Git" src="https://skillicons.dev/icons?i=docker%2Cgit&theme=light" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch%2Ctensorflow%2Csklearn&theme=dark">
+        <img alt="PyTorch, TensorFlow and scikit-learn" src="https://skillicons.dev/icons?i=pytorch%2Ctensorflow%2Csklearn&theme=light" height="40">
       </picture>
+      <br>
+      <sub>PyTorch · TensorFlow/Keras<br>scikit-learn · Pandas · NumPy</sub>
+    </td>
+    <td align="center" valign="top" colspan="3" width="480">
+      <b>Infra &amp; tools</b>
+      <br><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithubactions&theme=dark">
+        <img alt="Docker, Git and GitHub Actions" src="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithubactions&theme=light" height="40">
+      </picture>
+      <br>
+      <sub>Docker · Git<br>GitHub Actions (CI/CD)</sub>
     </td>
   </tr>
 </table>
@@ -121,5 +149,5 @@ Para conversar, me chame no [LinkedIn](https://www.linkedin.com/in/rochapaesc/) 
 
 <br>
 
-Want to talk? Message me on [LinkedIn](https://www.linkedin.com/in/rochapaesc/) or
+Feel free to say hi on [LinkedIn](https://www.linkedin.com/in/rochapaesc/) or
 [WhatsApp](https://wa.me/5589999228477).
