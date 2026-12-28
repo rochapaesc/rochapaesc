@@ -3,9 +3,9 @@
 <p align="center">
   Software Engineer · Back-end · Django · Mobile · Flutter · Docker
   <br><br>
-  <a href="https://www.linkedin.com/in/rochapaesc/">LinkedIn</a> ·
   <a href="https://wa.me/5589999228477">WhatsApp</a> ·
   <a href="https://www.instagram.com/rochapaesc/">Instagram</a> ·
+  <a href="https://www.youtube.com/@rochapaesc">YouTube</a> ·
   <a href="https://t.me/rochapaesc">Telegram</a>
 </p>
 
@@ -15,7 +15,7 @@ Hi! I'm Gabriel, a software engineer from Brazil with a degree in Systems Analys
 Development. I've been programming since high school, and for more than two years it has been my
 job.
 
-At the IT company where I work, I built the three systems below and take care of them end to end:
+At the IT company where I work, I've built several projects and take care of them end to end:
 planning, development, servers and deploys, plus code quality and CI/CD on GitHub Actions.
 
 Outside work, I study machine learning and deep learning and build projects in the field. In 2026
@@ -28,45 +28,16 @@ I published a paper at CLEI, in Mexico.
 Oi! Sou o Gabriel, engenheiro de software formado em Análise e Desenvolvimento de Sistemas.
 Programo desde o ensino médio, e há mais de dois anos isso é o meu trabalho.
 
-Na empresa de TI onde trabalho, criei os três sistemas abaixo e cuido deles de ponta a ponta:
-planejamento, desenvolvimento, servidores e deploy, além da qualidade do código e do CI/CD no
-GitHub Actions.
+Na empresa de TI onde trabalho, já desenvolvi diversos projetos e cuido deles de ponta a
+ponta: planejamento, desenvolvimento, servidores e deploy, além da qualidade do código e do CI/CD
+no GitHub Actions.
 
 Fora do trabalho, estudo machine learning e deep learning e desenvolvo projetos na área. Em 2026,
 publiquei um artigo no CLEI, no México.
 
-Para conversar, me chame no [LinkedIn](https://www.linkedin.com/in/rochapaesc/) ou no
-[WhatsApp](https://wa.me/5589999228477).
+Para conversar, me chame no [WhatsApp](https://wa.me/5589999228477).
 
 </details>
-
-## What I've built
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://lp.weducar.com/"><img src="assets/weducar.jpg" alt="Weducar landing page"></a>
-      <h3><a href="https://lp.weducar.com/">Weducar</a></h3>
-      School management: grades, report cards, attendance and WhatsApp messages to families.
-      <br><br>
-      <sub>Django · PostgreSQL · Redis · React · Astro · 2025</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://wscan.com.br/"><img src="assets/wscan.jpg" alt="WScan landing page"></a>
-      <h3><a href="https://wscan.com.br/">WScan</a></h3>
-      Grades multiple-choice tests from a phone photo of the answer sheet.
-      <br><br>
-      <sub>Django · PostgreSQL · Redis · React · Flutter · 2026</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://licittudo.com.br/"><img src="assets/licittudo.jpg" alt="Licittudo landing page"></a>
-      <h3><a href="https://licittudo.com.br/">Licittudo</a></h3>
-      Construction and public-tender budgets, built on the SINAPI, SICRO, ORSE and SEINFRA price tables.
-      <br><br>
-      <sub>Django · PostgreSQL · Redis · React · Astro · 2026</sub>
-    </td>
-  </tr>
-</table>
 
 ## Research
 
@@ -149,5 +120,4 @@ conference.
 
 <br>
 
-Feel free to say hi on [LinkedIn](https://www.linkedin.com/in/rochapaesc/) or
-[WhatsApp](https://wa.me/5589999228477).
+Feel free to say hi on [WhatsApp](https://wa.me/5589999228477).
